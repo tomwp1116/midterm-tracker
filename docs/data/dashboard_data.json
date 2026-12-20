@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stats": {
     "senate_dem_pct": 94,
     "senate_rep_pct": 6,
@@ -169,11 +169,6 @@
         }
       ],
       "time_series": [
-        {
-          "date": "6/3",
-          "polymarket": null,
-          "kalshi": null
-        },
         {
           "date": "6/4",
           "polymarket": null,
@@ -1166,6 +1161,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": null,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": null,
           "kalshi": null
         }
@@ -12421,10 +12421,15 @@
         },
         {
           "date": "12/20",
-          "Eric Swalwell": 58.5,
-          "Steve Hilton": 29.5,
-          "Tom Steyer": 21.0,
-          "Xavier Becerra": 10.0
+          "Eric Swalwell": 0.0,
+          "Steve Hilton": 100.0,
+          "Tom Steyer": 0.0,
+          "Xavier Becerra": 100.0,
+          "Butch Ware": 0.0,
+          "Elaine Culotti": 0.0,
+          "Javen Allen": 0.0,
+          "Jimmy Parker": 0.0,
+          "Sharifah Hardie": 0.0
         },
         {
           "date": "12/21",
@@ -71208,11 +71213,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 88,
-          "kalshi": 91
-        },
-        {
           "date": "6/4",
           "polymarket": 88,
           "kalshi": 83
@@ -72204,6 +72204,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -76560,11 +76565,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 87,
-          "kalshi": 90
-        },
-        {
           "date": "6/4",
           "polymarket": 88,
           "kalshi": 90
@@ -77556,6 +77556,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -91918,11 +91923,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 93,
-          "kalshi": 91
-        },
-        {
           "date": "6/4",
           "polymarket": 93,
           "kalshi": 91
@@ -92914,6 +92914,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -94990,7 +94995,7 @@
       "state": "TN",
       "district": null,
       "description": "Will the total vote count for all participants in Tennessee Governor General Election be above 1730000?",
-      "dem_base": 0.976,
+      "dem_base": 0.971,
       "pm": "tennessee-governor-winner-2026",
       "kalshi": "KXMIDTERMVOTETURN-TNGOV-1730000",
       "kalshi_url": "https://kalshi.com/markets/kxmidtermvoteturn/midterm-voter-turnout/kxmidtermvoteturn-tngov",
@@ -95007,9 +95012,9 @@
       "race_to_watch": true,
       "had_disagreement": false,
       "movement": {
-        "label": "Steady",
-        "level": 1,
-        "change": 2
+        "label": "Moderate Shift",
+        "level": 2,
+        "change": 6
       },
       "polls": [
         {
@@ -95028,11 +95033,6 @@
         }
       ],
       "time_series": [
-        {
-          "date": "6/3",
-          "polymarket": null,
-          "kalshi": 7
-        },
         {
           "date": "6/4",
           "polymarket": null,
@@ -96027,6 +96027,11 @@
           "date": "12/19",
           "polymarket": null,
           "kalshi": 98
+        },
+        {
+          "date": "12/20",
+          "polymarket": null,
+          "kalshi": 97
         }
       ],
       "note": null
@@ -199568,11 +199573,6 @@
       "polls": null,
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 81,
-          "kalshi": 78
-        },
-        {
           "date": "6/4",
           "polymarket": 81,
           "kalshi": 78
@@ -200564,6 +200564,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": 81
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": 81
         }
@@ -208811,11 +208816,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": null,
-          "kalshi": 60
-        },
-        {
           "date": "6/4",
           "polymarket": null,
           "kalshi": 60
@@ -209807,6 +209807,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": null,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": null,
           "kalshi": null
         }
@@ -224340,11 +224345,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 85,
-          "kalshi": 81
-        },
-        {
           "date": "6/4",
           "polymarket": 85,
           "kalshi": 82
@@ -225336,6 +225336,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -226366,11 +226371,13 @@
           "Brad Raffensperger": 0.5,
           "Brian Kemp": 2.5,
           "Buddy Carter": 9.5,
-          "Derek Dooley": 10.5,
+          "Derek Dooley": 0.0,
           "John King": 1.0,
           "Marjorie Taylor-Greene": 3.5,
-          "Mike Collins": 73.5,
-          "Rich McCormick": 0.5
+          "Mike Collins": 100.0,
+          "Rich McCormick": 0.5,
+          "Christina Loren Clement": 0.0,
+          "Christoph La'Flare Chapman": 0.0
         },
         {
           "date": "12/21",
@@ -231032,9 +231039,16 @@
         },
         {
           "date": "12/20",
-          "Ashley Hinson": 89.5,
-          "Jim Carlin": 5.5,
-          "Pat Grassley": 1.0
+          "Ashley Hinson": 32.0,
+          "Jim Carlin": 3.5,
+          "Pat Grassley": 14.5,
+          "Brenna Bird": 4.0,
+          "Chuck Grassley": 11.0,
+          "Kari Lake": 8.0,
+          "Kim Reynolds": 5.0,
+          "Matt Whitaker": 7.0,
+          "Randy Feenstra": 5.0,
+          "Zach Nunn": 5.0
         },
         {
           "date": "12/21",
@@ -236535,11 +236549,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 47.5,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/6",
@@ -236548,11 +236562,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 47.0,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/7",
@@ -236561,11 +236575,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 47.5,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/8",
@@ -236574,11 +236588,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 48.5,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/9",
@@ -236587,11 +236601,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 48.0,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/10",
@@ -236600,11 +236614,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.5,
           "Raja Krishnamoorthi": 48.0,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "11/11",
@@ -236613,11 +236627,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 54.0,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/12",
@@ -236626,11 +236640,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 55.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/13",
@@ -236639,11 +236653,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 55.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/14",
@@ -236652,11 +236666,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 54.0,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/15",
@@ -236665,11 +236679,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 52.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/16",
@@ -236678,11 +236692,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 52.5,
-          "Robin Kelly": 2.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.5
         },
         {
           "date": "11/17",
@@ -236691,11 +236705,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 51.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/18",
@@ -236704,11 +236718,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 51.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/19",
@@ -236717,11 +236731,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 44.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 52.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 2.0
         },
         {
           "date": "11/20",
@@ -236730,11 +236744,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 43.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/21",
@@ -236743,11 +236757,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 42.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/22",
@@ -236756,11 +236770,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 42.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/23",
@@ -236769,11 +236783,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 42.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/24",
@@ -236782,11 +236796,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 42.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/25",
@@ -236795,11 +236809,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 42.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.5
         },
         {
           "date": "11/26",
@@ -236808,11 +236822,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 41.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "11/27",
@@ -236821,11 +236835,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 39.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "11/28",
@@ -236834,11 +236848,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 39.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "11/29",
@@ -236847,11 +236861,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 39.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "11/30",
@@ -236860,11 +236874,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "12/1",
@@ -236873,11 +236887,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "12/2",
@@ -236886,11 +236900,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 7.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 7.5
         },
         {
           "date": "12/3",
@@ -236899,11 +236913,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 6.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 6.0
         },
         {
           "date": "12/4",
@@ -236912,11 +236926,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 6.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 6.0
         },
         {
           "date": "12/5",
@@ -236925,11 +236939,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 34.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 5.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.5
         },
         {
           "date": "12/6",
@@ -236938,11 +236952,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 34.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 5.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.5
         },
         {
           "date": "12/7",
@@ -236951,11 +236965,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 6.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 6.0
         },
         {
           "date": "12/8",
@@ -236964,11 +236978,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/9",
@@ -236977,11 +236991,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/10",
@@ -236990,11 +237004,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/11",
@@ -237003,11 +237017,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/12",
@@ -237016,11 +237030,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/13",
@@ -237029,11 +237043,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/14",
@@ -237042,11 +237056,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/15",
@@ -237055,11 +237069,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/16",
@@ -237068,11 +237082,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/18",
@@ -237081,11 +237095,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/19",
@@ -237094,11 +237108,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/20",
@@ -237107,11 +237121,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/21",
@@ -237120,11 +237134,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.0,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/22",
@@ -237133,11 +237147,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/23",
@@ -237146,11 +237160,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.0,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/24",
@@ -237159,11 +237173,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.5,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/25",
@@ -237172,11 +237186,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 34.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/26",
@@ -237185,11 +237199,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 34.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 9.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 9.0
         },
         {
           "date": "12/27",
@@ -237198,11 +237212,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 34.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/28",
@@ -237211,11 +237225,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 55.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/29",
@@ -237224,11 +237238,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 55.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/30",
@@ -237237,11 +237251,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "12/31",
@@ -237250,11 +237264,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.0,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/1",
@@ -237263,11 +237277,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/2",
@@ -237276,11 +237290,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 30.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/3",
@@ -237289,11 +237303,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 57.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/4",
@@ -237302,11 +237316,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/5",
@@ -237315,11 +237329,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/6",
@@ -237328,11 +237342,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/7",
@@ -237341,11 +237355,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.5,
-          "Robin Kelly": 8.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 8.5
         },
         {
           "date": "1/8",
@@ -237354,11 +237368,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 25.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 66.5,
-          "Robin Kelly": 6.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 6.5
         },
         {
           "date": "1/9",
@@ -237367,11 +237381,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 3.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 3.5
         },
         {
           "date": "1/10",
@@ -237380,11 +237394,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 4.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.0
         },
         {
           "date": "1/11",
@@ -237393,11 +237407,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 4.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.0
         },
         {
           "date": "1/12",
@@ -237406,11 +237420,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 4.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.0
         },
         {
           "date": "1/13",
@@ -237419,11 +237433,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 4.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.0
         },
         {
           "date": "1/14",
@@ -237432,11 +237446,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 74.0,
-          "Robin Kelly": 4.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.0
         },
         {
           "date": "1/16",
@@ -237445,11 +237459,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 72.5,
-          "Robin Kelly": 3.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 3.5
         },
         {
           "date": "1/17",
@@ -237458,11 +237472,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 70.5,
-          "Robin Kelly": 3.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 3.5
         },
         {
           "date": "1/18",
@@ -237471,11 +237485,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 71.5,
-          "Robin Kelly": 3.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 3.5
         },
         {
           "date": "1/19",
@@ -237484,11 +237498,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 70.0,
-          "Robin Kelly": 4.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.5
         },
         {
           "date": "1/20",
@@ -237497,11 +237511,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 20.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 71.5,
-          "Robin Kelly": 4.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.5
         },
         {
           "date": "1/21",
@@ -237510,11 +237524,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 69.0,
-          "Robin Kelly": 5.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.0
         },
         {
           "date": "1/22",
@@ -237523,11 +237537,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 70.0,
-          "Robin Kelly": 5.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.0
         },
         {
           "date": "1/23",
@@ -237536,11 +237550,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 21.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 69.5,
-          "Robin Kelly": 5.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.0
         },
         {
           "date": "1/24",
@@ -237549,11 +237563,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 20.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 70.5,
-          "Robin Kelly": 5.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.0
         },
         {
           "date": "1/25",
@@ -237562,11 +237576,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 20.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 68.5,
-          "Robin Kelly": 5.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 5.0
         },
         {
           "date": "1/26",
@@ -237575,11 +237589,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 22.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 70.0,
-          "Robin Kelly": 4.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 4.5
         },
         {
           "date": "1/27",
@@ -237588,11 +237602,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 32.5,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 60.5,
-          "Robin Kelly": 3.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 1.0,
+          "Robin Kelly": 3.5
         },
         {
           "date": "1/28",
@@ -237601,11 +237615,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 37.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 59.0,
-          "Robin Kelly": 2.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.5
         },
         {
           "date": "1/29",
@@ -237614,11 +237628,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 36.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 59.5,
-          "Robin Kelly": 2.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.5
         },
         {
           "date": "1/30",
@@ -237627,11 +237641,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 30.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 64.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "1/31",
@@ -237640,11 +237654,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 67.0,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/1",
@@ -237653,11 +237667,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 30.0,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 67.0,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/2",
@@ -237666,11 +237680,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 29.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 66.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/3",
@@ -237679,11 +237693,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 30.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 66.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/4",
@@ -237692,11 +237706,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 65.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/5",
@@ -237705,11 +237719,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 33.0,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 10.0,
           "Raja Krishnamoorthi": 68.5,
-          "Robin Kelly": 3.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 3.0
         },
         {
           "date": "2/6",
@@ -237718,11 +237732,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 31.0,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 68.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/7",
@@ -237731,11 +237745,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 36.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 63.5,
-          "Robin Kelly": 2.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.5
         },
         {
           "date": "2/8",
@@ -237744,11 +237758,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 36.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 63.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "2/9",
@@ -237757,11 +237771,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 36.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 63.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "2/10",
@@ -237770,11 +237784,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 58.5,
-          "Robin Kelly": 2.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.5
         },
         {
           "date": "2/11",
@@ -237794,22 +237808,24 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 45.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 54.5,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "2/14",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 44.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 54.5,
           "Robin Kelly": 1.5
         },
         {
           "date": "2/15",
           "Juliana Stratton": 45.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 54.5,
           "Robin Kelly": 1.5
         },
@@ -237820,16 +237836,17 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 43.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 56.0,
-          "Robin Kelly": 1.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.5
         },
         {
           "date": "2/17",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 44.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 56.5,
           "Robin Kelly": 1.5
         },
@@ -237837,6 +237854,7 @@
           "date": "2/18",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 42.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 56.5,
           "Robin Kelly": 3.0
         },
@@ -237844,6 +237862,7 @@
           "date": "2/19",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 42.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 57.0,
           "Robin Kelly": 3.0
         },
@@ -237851,6 +237870,7 @@
           "date": "2/20",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 42.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 59.5,
           "Robin Kelly": 2.5
         },
@@ -237861,16 +237881,17 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 39.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 59.5,
-          "Robin Kelly": 2.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 2.0
         },
         {
           "date": "2/22",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 39.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 60.5,
           "Robin Kelly": 1.5
         },
@@ -237878,6 +237899,7 @@
           "date": "2/23",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 40.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 59.5,
           "Robin Kelly": 1.0
         },
@@ -237885,6 +237907,7 @@
           "date": "2/24",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 39.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 58.0,
           "Robin Kelly": 1.0
         },
@@ -237892,6 +237915,7 @@
           "date": "2/25",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 39.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 57.5,
           "Robin Kelly": 1.0
         },
@@ -237899,12 +237923,14 @@
           "date": "2/26",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 48.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 50.5
         },
         {
           "date": "2/27",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 40.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 58.5,
           "Robin Kelly": 1.0
         },
@@ -237912,6 +237938,7 @@
           "date": "2/28",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 41.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 59.0,
           "Robin Kelly": 1.0
         },
@@ -237922,16 +237949,17 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 38.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 63.5,
-          "Robin Kelly": 1.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.0
         },
         {
           "date": "3/2",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 36.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 62.5,
           "Robin Kelly": 1.0
         },
@@ -237939,6 +237967,7 @@
           "date": "3/3",
           "Alexi Giannoulias": 0.5,
           "Juliana Stratton": 32.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 67.5,
           "Robin Kelly": 1.0
         },
@@ -237947,6 +237976,7 @@
           "Alexi Giannoulias": 0.5,
           "Dick Durbin": 0.5,
           "Juliana Stratton": 54.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 46.5,
           "Robin Kelly": 0.5
         },
@@ -237957,17 +237987,18 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 53.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 47.0,
-          "Robin Kelly": 1.0,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 1.0
         },
         {
           "date": "3/6",
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 53.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 47.5,
           "Robin Kelly": 0.5
         },
@@ -237977,6 +238008,7 @@
           "Austin Mink": 0.5,
           "Dick Durbin": 0.5,
           "Juliana Stratton": 54.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 46.5,
           "Robin Kelly": 1.5
         },
@@ -237985,6 +238017,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 53.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 46.5,
           "Robin Kelly": 0.5
         },
@@ -237993,6 +238026,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 52.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 47.5,
           "Robin Kelly": 1.5
         },
@@ -238001,6 +238035,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 43.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 56.0,
           "Robin Kelly": 0.5
         },
@@ -238009,6 +238044,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 39.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 62.5,
           "Robin Kelly": 0.5
         },
@@ -238018,6 +238054,7 @@
           "Austin Mink": 0.5,
           "Dick Durbin": 0.5,
           "Juliana Stratton": 40.0,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 59.5,
           "Robin Kelly": 1.0
         },
@@ -238032,6 +238069,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 51.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 48.0,
           "Robin Kelly": 0.5
         },
@@ -238040,6 +238078,7 @@
           "Alexi Giannoulias": 0.5,
           "Austin Mink": 0.5,
           "Juliana Stratton": 50.5,
+          "Lauren Underwood": 0.5,
           "Raja Krishnamoorthi": 50.5,
           "Robin Kelly": 1.0
         },
@@ -238050,11 +238089,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 51.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 48.5,
-          "Robin Kelly": 0.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 0.5
         },
         {
           "date": "3/17",
@@ -238063,11 +238102,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 48.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 53.0,
-          "Robin Kelly": 0.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 0.5
         },
         {
           "date": "3/18",
@@ -238076,11 +238115,11 @@
           "Dick Durbin": 0.5,
           "Juliana Stratton": 99.5,
           "Kwame Raoul": 0.5,
-          "Meredith Shiner": 0.5,
+          "Lauren Underwood": 0.5,
           "Rahm Emanuel": 0.5,
           "Raja Krishnamoorthi": 0.5,
-          "Robin Kelly": 0.5,
-          "Rod Blajegovich": 0.5
+          "Robert Peters": 0.5,
+          "Robin Kelly": 0.5
         },
         {
           "date": "3/19",
@@ -238089,11 +238128,11 @@
           "Dick Durbin": 1.0,
           "Juliana Stratton": 99.0,
           "Kwame Raoul": 1.0,
-          "Meredith Shiner": 1.0,
+          "Lauren Underwood": 1.0,
           "Rahm Emanuel": 1.0,
           "Raja Krishnamoorthi": 1.0,
-          "Robin Kelly": 1.0,
-          "Rod Blajegovich": 1.0
+          "Robert Peters": 1.0,
+          "Robin Kelly": 1.0
         }
       ],
       "note": null
@@ -249961,11 +250000,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 59,
-          "kalshi": 54
-        },
-        {
           "date": "6/4",
           "polymarket": 50,
           "kalshi": 48
@@ -250959,6 +250993,11 @@
           "date": "12/19",
           "polymarket": 100,
           "kalshi": null
+        },
+        {
+          "date": "12/20",
+          "polymarket": 100,
+          "kalshi": null
         }
       ],
       "note": null
@@ -251512,7 +251551,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/6",
@@ -251523,7 +251562,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/7",
@@ -251534,7 +251573,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/8",
@@ -251545,7 +251584,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/9",
@@ -251556,7 +251595,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/10",
@@ -251567,7 +251606,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/11",
@@ -251578,7 +251617,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/12",
@@ -251589,7 +251628,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/13",
@@ -251600,7 +251639,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/14",
@@ -251611,7 +251650,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/15",
@@ -251622,7 +251661,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/16",
@@ -251633,7 +251672,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/17",
@@ -251644,7 +251683,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/18",
@@ -251655,7 +251694,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/19",
@@ -251666,7 +251705,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/20",
@@ -251677,7 +251716,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/21",
@@ -251688,7 +251727,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/22",
@@ -251699,7 +251738,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/23",
@@ -251710,7 +251749,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/24",
@@ -251721,7 +251760,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/25",
@@ -251732,7 +251771,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/26",
@@ -251743,7 +251782,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/27",
@@ -251754,7 +251793,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/28",
@@ -251765,7 +251804,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/29",
@@ -251776,7 +251815,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "11/30",
@@ -251787,7 +251826,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/1",
@@ -251798,7 +251837,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/2",
@@ -251809,7 +251848,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/3",
@@ -251820,7 +251859,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/4",
@@ -251831,7 +251870,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/5",
@@ -251842,7 +251881,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/6",
@@ -251853,7 +251892,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/7",
@@ -251864,7 +251903,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/8",
@@ -251875,7 +251914,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/9",
@@ -251886,7 +251925,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/10",
@@ -251897,7 +251936,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/11",
@@ -251908,7 +251947,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/12",
@@ -251919,7 +251958,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/13",
@@ -251930,7 +251969,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/14",
@@ -251941,7 +251980,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/15",
@@ -251952,7 +251991,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/16",
@@ -251963,7 +252002,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/17",
@@ -251974,7 +252013,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/18",
@@ -251985,7 +252024,7 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/19",
@@ -251996,17 +252035,18 @@
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
           "Troy Jackson": 0.0,
-          "Player J": 0.0
+          "any other person": 0.0
         },
         {
           "date": "12/20",
-          "Chellie Pingree": 1.0,
-          "Dan Kleban": 1.5,
-          "Graham Platner": 65.5,
-          "Janet Mills": 35.5,
-          "Jared Golden": 0.5,
-          "Jordan Wood": 0.5,
-          "Troy Jackson": 0.5
+          "Chellie Pingree": 0.0,
+          "Dan Kleban": 0.0,
+          "Graham Platner": 100.0,
+          "Janet Mills": 0.0,
+          "Jared Golden": 0.0,
+          "Jordan Wood": 0.0,
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "12/21",
@@ -253768,8 +253808,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/11",
@@ -253779,8 +253819,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/12",
@@ -253790,8 +253830,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/13",
@@ -253801,8 +253841,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/14",
@@ -253812,8 +253852,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/15",
@@ -253823,8 +253863,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/16",
@@ -253834,8 +253874,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/17",
@@ -253845,8 +253885,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/18",
@@ -253856,8 +253896,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/19",
@@ -253867,8 +253907,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/20",
@@ -253878,8 +253918,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/21",
@@ -253889,8 +253929,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/22",
@@ -253900,8 +253940,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/23",
@@ -253911,8 +253951,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/24",
@@ -253922,8 +253962,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/25",
@@ -253933,8 +253973,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/26",
@@ -253944,8 +253984,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/27",
@@ -253955,8 +253995,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/28",
@@ -253966,8 +254006,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/29",
@@ -253977,8 +254017,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "6/30",
@@ -253988,8 +254028,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/1",
@@ -253999,8 +254039,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/2",
@@ -254010,8 +254050,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/3",
@@ -254021,8 +254061,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/4",
@@ -254032,8 +254072,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/5",
@@ -254043,8 +254083,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/6",
@@ -254054,8 +254094,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/7",
@@ -254065,8 +254105,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/8",
@@ -254076,8 +254116,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/9",
@@ -254087,8 +254127,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/10",
@@ -254098,8 +254138,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/11",
@@ -254109,8 +254149,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/12",
@@ -254120,8 +254160,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/13",
@@ -254131,8 +254171,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/14",
@@ -254142,8 +254182,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/15",
@@ -254153,8 +254193,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/16",
@@ -254164,8 +254204,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/17",
@@ -254175,8 +254215,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/18",
@@ -254186,8 +254226,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/19",
@@ -254197,8 +254237,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/20",
@@ -254208,8 +254248,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/21",
@@ -254219,8 +254259,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/22",
@@ -254230,8 +254270,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/23",
@@ -254241,8 +254281,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/24",
@@ -254252,8 +254292,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/25",
@@ -254263,8 +254303,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/26",
@@ -254274,8 +254314,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/27",
@@ -254285,8 +254325,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/28",
@@ -254296,8 +254336,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/29",
@@ -254307,8 +254347,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/30",
@@ -254318,8 +254358,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "7/31",
@@ -254329,8 +254369,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/1",
@@ -254340,8 +254380,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/2",
@@ -254351,8 +254391,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/3",
@@ -254362,8 +254402,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/4",
@@ -254373,8 +254413,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/5",
@@ -254384,8 +254424,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/6",
@@ -254395,8 +254435,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/7",
@@ -254406,8 +254446,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/8",
@@ -254417,8 +254457,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/9",
@@ -254428,8 +254468,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/10",
@@ -254439,8 +254479,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/11",
@@ -254450,8 +254490,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/12",
@@ -254461,8 +254501,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/13",
@@ -254472,8 +254512,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/14",
@@ -254483,8 +254523,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/15",
@@ -254494,8 +254534,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/16",
@@ -254505,8 +254545,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/17",
@@ -254516,8 +254556,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/18",
@@ -254527,8 +254567,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/19",
@@ -254538,8 +254578,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/20",
@@ -254549,8 +254589,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/21",
@@ -254560,8 +254600,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/22",
@@ -254571,8 +254611,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/23",
@@ -254582,8 +254622,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/24",
@@ -254593,8 +254633,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/25",
@@ -254604,8 +254644,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/26",
@@ -254615,8 +254655,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/27",
@@ -254626,8 +254666,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/28",
@@ -254637,8 +254677,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/29",
@@ -254648,8 +254688,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/30",
@@ -254659,8 +254699,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "8/31",
@@ -254670,8 +254710,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/1",
@@ -254681,8 +254721,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/2",
@@ -254692,8 +254732,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/3",
@@ -254703,8 +254743,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/4",
@@ -254714,8 +254754,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/5",
@@ -254725,8 +254765,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/6",
@@ -254736,8 +254776,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/7",
@@ -254747,8 +254787,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/8",
@@ -254758,8 +254798,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/9",
@@ -254769,8 +254809,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/10",
@@ -254780,8 +254820,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/11",
@@ -254791,8 +254831,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/12",
@@ -254802,8 +254842,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/13",
@@ -254813,8 +254853,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/14",
@@ -254824,8 +254864,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/15",
@@ -254835,8 +254875,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/16",
@@ -254846,8 +254886,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/17",
@@ -254857,8 +254897,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/18",
@@ -254868,8 +254908,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/19",
@@ -254879,8 +254919,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/20",
@@ -254890,8 +254930,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/21",
@@ -254901,8 +254941,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/22",
@@ -254912,8 +254952,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/23",
@@ -254923,8 +254963,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/24",
@@ -254934,8 +254974,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/25",
@@ -254945,8 +254985,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/26",
@@ -254956,8 +254996,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/27",
@@ -254967,8 +255007,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/28",
@@ -254978,8 +255018,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/29",
@@ -254989,8 +255029,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "9/30",
@@ -255000,8 +255040,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/1",
@@ -255011,8 +255051,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/2",
@@ -255022,8 +255062,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/3",
@@ -255033,8 +255073,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/4",
@@ -255044,8 +255084,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/5",
@@ -255055,8 +255095,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/6",
@@ -255066,8 +255106,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/7",
@@ -255077,8 +255117,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/8",
@@ -255088,8 +255128,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/9",
@@ -255099,8 +255139,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/10",
@@ -255110,8 +255150,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/11",
@@ -255121,8 +255161,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/12",
@@ -255132,8 +255172,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/13",
@@ -255143,8 +255183,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/14",
@@ -255154,8 +255194,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/15",
@@ -255165,8 +255205,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/16",
@@ -255176,8 +255216,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/17",
@@ -255187,8 +255227,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/18",
@@ -255198,8 +255238,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/19",
@@ -255209,8 +255249,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/20",
@@ -255220,8 +255260,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/21",
@@ -255231,8 +255271,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/22",
@@ -255242,8 +255282,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/23",
@@ -255253,8 +255293,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/24",
@@ -255264,8 +255304,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/25",
@@ -255275,8 +255315,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/26",
@@ -255286,8 +255326,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/27",
@@ -255297,8 +255337,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/28",
@@ -255308,8 +255348,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/29",
@@ -255319,8 +255359,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/30",
@@ -255330,8 +255370,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "10/31",
@@ -255341,8 +255381,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "11/1",
@@ -255352,8 +255392,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "11/2",
@@ -255363,8 +255403,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "11/3",
@@ -255374,8 +255414,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         },
         {
           "date": "11/4",
@@ -255385,8 +255425,8 @@
           "Janet Mills": 0.0,
           "Jared Golden": 0.0,
           "Jordan Wood": 0.0,
-          "Player J": 0.0,
-          "Troy Jackson": 0.0
+          "Troy Jackson": 0.0,
+          "any other person": 0.0
         }
       ],
       "note": null
@@ -258165,11 +258205,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 68,
-          "kalshi": 68
-        },
-        {
           "date": "6/4",
           "polymarket": 66,
           "kalshi": 70
@@ -259161,6 +259196,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -260778,7 +260818,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/6",
@@ -260790,7 +260831,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/7",
@@ -260802,7 +260844,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/8",
@@ -260814,7 +260857,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/9",
@@ -260826,7 +260870,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/10",
@@ -260838,7 +260883,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/11",
@@ -260850,7 +260896,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/12",
@@ -260862,7 +260909,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/13",
@@ -260874,7 +260922,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/14",
@@ -260886,7 +260935,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/15",
@@ -260898,7 +260948,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/16",
@@ -260910,7 +260961,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/17",
@@ -260922,7 +260974,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/18",
@@ -260934,7 +260987,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/19",
@@ -260946,7 +261000,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/20",
@@ -260958,7 +261013,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/21",
@@ -260970,7 +261026,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/22",
@@ -260982,7 +261039,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/23",
@@ -260994,7 +261052,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/24",
@@ -261006,7 +261065,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/25",
@@ -261018,7 +261078,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/26",
@@ -261030,7 +261091,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/27",
@@ -261042,7 +261104,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/28",
@@ -261054,7 +261117,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/29",
@@ -261066,7 +261130,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "11/30",
@@ -261078,7 +261143,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/1",
@@ -261090,7 +261156,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/2",
@@ -261102,7 +261169,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/3",
@@ -261114,7 +261182,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/4",
@@ -261126,7 +261195,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/5",
@@ -261138,7 +261208,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/6",
@@ -261150,7 +261221,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/7",
@@ -261162,7 +261234,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/8",
@@ -261174,7 +261247,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/9",
@@ -261186,7 +261260,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/10",
@@ -261198,7 +261273,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/11",
@@ -261210,7 +261286,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/12",
@@ -261222,7 +261299,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/13",
@@ -261234,7 +261312,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/14",
@@ -261246,7 +261325,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/15",
@@ -261258,7 +261338,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/16",
@@ -261270,7 +261351,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/17",
@@ -261282,7 +261364,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/18",
@@ -261294,7 +261377,8 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/19",
@@ -261306,19 +261390,21 @@
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
           "Rashida Tlaib": 0.0,
-          "Sarah Anthony": 0.0
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/20",
-          "Abdul El-Sayed": 28.5,
-          "Andy Levin": 0.5,
-          "Dana Nessel": 1.0,
-          "Haley Stevens": 22.0,
-          "Kristen McDonald Rivet": 1.0,
-          "Mallory McMorrow": 45.5,
-          "Matt Sahr": 0.5,
-          "Rashida Tlaib": 1.0,
-          "Sarah Anthony": 0.5
+          "Abdul El-Sayed": 100.0,
+          "Andy Levin": 0.0,
+          "Dana Nessel": 0.0,
+          "Haley Stevens": 0.0,
+          "Kristen McDonald Rivet": 0.0,
+          "Mallory McMorrow": 0.0,
+          "Matt Sahr": 0.0,
+          "Rashida Tlaib": 0.0,
+          "Sarah Anthony": 0.0,
+          "Person G": 0.0
         },
         {
           "date": "12/21",
@@ -262321,7 +262407,6 @@
           "Kristen McDonald Rivet": 0.5,
           "Mallory McMorrow": 59.0,
           "Matt Sahr": 0.5,
-          "Peggy Flanagan": 0.0,
           "Rashida Tlaib": 1.0,
           "Sarah Anthony": 0.5
         },
@@ -264014,6 +264099,7 @@
           "Kristen McDonald Rivet": 0.1,
           "Mallory McMorrow": 0.1,
           "Matt Sahr": 0.1,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.1,
           "Sarah Anthony": 0.1
         },
@@ -264026,6 +264112,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264038,6 +264125,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264050,6 +264138,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264062,6 +264151,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264074,6 +264164,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264086,6 +264177,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264098,6 +264190,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264110,6 +264203,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264122,6 +264216,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264134,6 +264229,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264146,6 +264242,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264158,6 +264255,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264170,6 +264268,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264182,6 +264281,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264194,6 +264294,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264206,6 +264307,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264218,6 +264320,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264230,6 +264333,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264242,6 +264346,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264254,6 +264359,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264266,6 +264372,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264278,6 +264385,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264290,6 +264398,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264302,6 +264411,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264314,6 +264424,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264326,6 +264437,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264338,6 +264450,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264350,6 +264463,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264362,6 +264476,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264374,6 +264489,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264386,6 +264502,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264398,6 +264515,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264410,6 +264528,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264422,6 +264541,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264434,6 +264554,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264446,6 +264567,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264458,6 +264580,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264470,6 +264593,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264482,6 +264606,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264494,6 +264619,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264506,6 +264632,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264518,6 +264645,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264530,6 +264658,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264542,6 +264671,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264554,6 +264684,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264566,6 +264697,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264578,6 +264710,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264590,6 +264723,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264602,6 +264736,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264614,6 +264749,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264626,6 +264762,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264638,6 +264775,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264650,6 +264788,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264662,6 +264801,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264674,6 +264814,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264686,6 +264827,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264698,6 +264840,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264710,6 +264853,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264722,6 +264866,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264734,6 +264879,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264746,6 +264892,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264758,6 +264905,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264770,6 +264918,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264782,6 +264931,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264794,6 +264944,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264806,6 +264957,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264818,6 +264970,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264830,6 +264983,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264842,6 +264996,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264854,6 +265009,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264866,6 +265022,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264878,6 +265035,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264890,6 +265048,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264902,6 +265061,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264914,6 +265074,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264926,6 +265087,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264938,6 +265100,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264950,6 +265113,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264962,6 +265126,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264974,6 +265139,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264986,6 +265152,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -264998,6 +265165,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265010,6 +265178,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265022,6 +265191,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265034,6 +265204,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265046,6 +265217,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265058,6 +265230,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265070,6 +265243,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265082,6 +265256,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265094,6 +265269,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         },
@@ -265106,6 +265282,7 @@
           "Kristen McDonald Rivet": 0.0,
           "Mallory McMorrow": 0.0,
           "Matt Sahr": 0.0,
+          "Person G": 0.0,
           "Rashida Tlaib": 0.0,
           "Sarah Anthony": 0.0
         }
@@ -278946,11 +279123,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 84,
-          "kalshi": 85
-        },
-        {
           "date": "6/4",
           "polymarket": 84,
           "kalshi": 85
@@ -279942,6 +280114,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -282946,11 +283123,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 21,
-          "kalshi": 18
-        },
-        {
           "date": "6/4",
           "polymarket": 22,
           "kalshi": 19
@@ -283944,6 +284116,11 @@
           "date": "12/19",
           "polymarket": 0,
           "kalshi": null
+        },
+        {
+          "date": "12/20",
+          "polymarket": 0,
+          "kalshi": null
         }
       ],
       "note": null
@@ -284244,11 +284421,6 @@
         }
       ],
       "time_series": [
-        {
-          "date": "6/3",
-          "polymarket": 84,
-          "kalshi": 83
-        },
         {
           "date": "6/4",
           "polymarket": 83,
@@ -285241,6 +285413,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -306548,11 +306725,6 @@
       ],
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 40,
-          "kalshi": 40
-        },
-        {
           "date": "6/4",
           "polymarket": 40,
           "kalshi": 40
@@ -307544,6 +307716,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": null
         }
@@ -310253,9 +310430,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 4.5,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/6",
@@ -310266,9 +310443,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 4.5,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/7",
@@ -310279,9 +310456,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/8",
@@ -310292,9 +310469,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/10",
@@ -310305,9 +310482,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/11",
@@ -310318,9 +310495,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/12",
@@ -310331,9 +310508,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/13",
@@ -310344,9 +310521,9 @@
           "Jasmine Crockett": 39.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 1.5
+          "Scott Kelly": 1.5,
+          "Veronica Escobar": 1.5
         },
         {
           "date": "11/14",
@@ -310357,9 +310534,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 4.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/15",
@@ -310370,9 +310547,9 @@
           "Jasmine Crockett": 39.0,
           "Juli\u00e1n Castro": 3.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/16",
@@ -310383,9 +310560,9 @@
           "Jasmine Crockett": 41.0,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/17",
@@ -310396,9 +310573,9 @@
           "Jasmine Crockett": 40.5,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/18",
@@ -310409,9 +310586,9 @@
           "Jasmine Crockett": 39.5,
           "Juli\u00e1n Castro": 3.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/19",
@@ -310422,9 +310599,9 @@
           "Jasmine Crockett": 34.5,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/20",
@@ -310435,9 +310612,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 3.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/23",
@@ -310448,9 +310625,9 @@
           "Jasmine Crockett": 42.5,
           "Juli\u00e1n Castro": 3.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/24",
@@ -310461,9 +310638,9 @@
           "Jasmine Crockett": 41.5,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/25",
@@ -310474,9 +310651,9 @@
           "Jasmine Crockett": 40.0,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/26",
@@ -310487,9 +310664,9 @@
           "Jasmine Crockett": 40.5,
           "Juli\u00e1n Castro": 2.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/27",
@@ -310500,9 +310677,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 2.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/28",
@@ -310513,9 +310690,9 @@
           "Jasmine Crockett": 38.0,
           "Juli\u00e1n Castro": 2.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         },
         {
           "date": "11/29",
@@ -310526,9 +310703,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 2.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "11/30",
@@ -310539,9 +310716,9 @@
           "Jasmine Crockett": 40.0,
           "Juli\u00e1n Castro": 2.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/1",
@@ -310552,9 +310729,9 @@
           "Jasmine Crockett": 43.5,
           "Juli\u00e1n Castro": 2.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/2",
@@ -310565,9 +310742,9 @@
           "Jasmine Crockett": 39.0,
           "Juli\u00e1n Castro": 10.0,
           "Nathan Johnson": 3.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 2.5
+          "Scott Kelly": 2.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/3",
@@ -310578,9 +310755,9 @@
           "Jasmine Crockett": 42.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/4",
@@ -310591,9 +310768,9 @@
           "Jasmine Crockett": 44.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/5",
@@ -310604,9 +310781,9 @@
           "Jasmine Crockett": 45.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/6",
@@ -310617,9 +310794,9 @@
           "Jasmine Crockett": 44.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/7",
@@ -310630,9 +310807,9 @@
           "Jasmine Crockett": 44.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/8",
@@ -310643,9 +310820,9 @@
           "Jasmine Crockett": 44.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/9",
@@ -310656,9 +310833,9 @@
           "Jasmine Crockett": 50.0,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/10",
@@ -310669,9 +310846,9 @@
           "Jasmine Crockett": 45.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/11",
@@ -310682,9 +310859,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/12",
@@ -310695,9 +310872,9 @@
           "Jasmine Crockett": 34.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 1.5,
           "Ronald Gutierrez": 1.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/13",
@@ -310708,9 +310885,9 @@
           "Jasmine Crockett": 40.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/14",
@@ -310721,9 +310898,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/15",
@@ -310734,9 +310911,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/16",
@@ -310747,9 +310924,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/17",
@@ -310760,9 +310937,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/18",
@@ -310773,9 +310950,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/19",
@@ -310786,9 +310963,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/20",
@@ -310799,9 +310976,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 1.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/21",
@@ -310812,9 +310989,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/22",
@@ -310825,9 +311002,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/23",
@@ -310838,9 +311015,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/24",
@@ -310851,9 +311028,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/25",
@@ -310864,9 +311041,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/26",
@@ -310877,9 +311054,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/27",
@@ -310890,9 +311067,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/28",
@@ -310903,9 +311080,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/29",
@@ -310916,9 +311093,9 @@
           "Jasmine Crockett": 40.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/30",
@@ -310929,9 +311106,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "12/31",
@@ -310942,9 +311119,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/1",
@@ -310955,9 +311132,9 @@
           "Jasmine Crockett": 37.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/2",
@@ -310968,9 +311145,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/3",
@@ -310981,9 +311158,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/4",
@@ -310994,9 +311171,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/5",
@@ -311007,9 +311184,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/6",
@@ -311020,9 +311197,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/7",
@@ -311033,9 +311210,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/8",
@@ -311046,9 +311223,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/9",
@@ -311059,9 +311236,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/10",
@@ -311072,9 +311249,9 @@
           "Jasmine Crockett": 32.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/11",
@@ -311085,9 +311262,9 @@
           "Jasmine Crockett": 34.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/12",
@@ -311098,9 +311275,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/13",
@@ -311111,9 +311288,9 @@
           "Jasmine Crockett": 34.0,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/14",
@@ -311124,9 +311301,9 @@
           "Jasmine Crockett": 32.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/15",
@@ -311137,9 +311314,9 @@
           "Jasmine Crockett": 28.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/16",
@@ -311150,9 +311327,9 @@
           "Jasmine Crockett": 17.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/17",
@@ -311163,9 +311340,9 @@
           "Jasmine Crockett": 17.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/18",
@@ -311176,9 +311353,9 @@
           "Jasmine Crockett": 16.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/19",
@@ -311189,9 +311366,9 @@
           "Jasmine Crockett": 15.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/20",
@@ -311202,9 +311379,9 @@
           "Jasmine Crockett": 16.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/21",
@@ -311215,9 +311392,9 @@
           "Jasmine Crockett": 15.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/22",
@@ -311228,9 +311405,9 @@
           "Jasmine Crockett": 18.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/23",
@@ -311241,9 +311418,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/24",
@@ -311254,9 +311431,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/25",
@@ -311267,9 +311444,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/26",
@@ -311280,9 +311457,9 @@
           "Jasmine Crockett": 20.0,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/27",
@@ -311293,9 +311470,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/28",
@@ -311306,9 +311483,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/29",
@@ -311319,9 +311496,9 @@
           "Jasmine Crockett": 19.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/30",
@@ -311332,9 +311509,9 @@
           "Jasmine Crockett": 24.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "1/31",
@@ -311345,9 +311522,9 @@
           "Jasmine Crockett": 24.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/1",
@@ -311358,9 +311535,9 @@
           "Jasmine Crockett": 24.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/2",
@@ -311371,9 +311548,9 @@
           "Jasmine Crockett": 22.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/3",
@@ -311384,9 +311561,9 @@
           "Jasmine Crockett": 24.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/4",
@@ -311397,9 +311574,9 @@
           "Jasmine Crockett": 20.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/5",
@@ -311410,9 +311587,9 @@
           "Jasmine Crockett": 20.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/6",
@@ -311423,9 +311600,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/7",
@@ -311436,9 +311613,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/8",
@@ -311449,9 +311626,9 @@
           "Jasmine Crockett": 24.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/9",
@@ -311462,9 +311639,9 @@
           "Jasmine Crockett": 26.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/10",
@@ -311475,9 +311652,9 @@
           "Jasmine Crockett": 34.0,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/11",
@@ -311502,9 +311679,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/14",
@@ -311515,9 +311692,9 @@
           "Jasmine Crockett": 39.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/15",
@@ -311528,9 +311705,9 @@
           "Jasmine Crockett": 38.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/16",
@@ -311541,9 +311718,9 @@
           "Jasmine Crockett": 39.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/17",
@@ -311554,9 +311731,9 @@
           "Jasmine Crockett": 36.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/18",
@@ -311567,9 +311744,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/19",
@@ -311580,9 +311757,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/20",
@@ -311593,9 +311770,9 @@
           "Jasmine Crockett": 29.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/21",
@@ -311606,9 +311783,9 @@
           "Jasmine Crockett": 28.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/22",
@@ -311619,9 +311796,9 @@
           "Jasmine Crockett": 22.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/23",
@@ -311632,9 +311809,9 @@
           "Jasmine Crockett": 21.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/24",
@@ -311645,9 +311822,9 @@
           "Jasmine Crockett": 22.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/25",
@@ -311658,9 +311835,9 @@
           "Jasmine Crockett": 21.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/26",
@@ -311671,9 +311848,9 @@
           "Jasmine Crockett": 30.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/27",
@@ -311684,9 +311861,9 @@
           "Jasmine Crockett": 30.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "2/28",
@@ -311697,9 +311874,9 @@
           "Jasmine Crockett": 35.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "3/1",
@@ -311710,9 +311887,9 @@
           "Jasmine Crockett": 31.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "3/2",
@@ -311723,9 +311900,9 @@
           "Jasmine Crockett": 25.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "3/3",
@@ -311736,9 +311913,9 @@
           "Jasmine Crockett": 16.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "3/4",
@@ -311749,9 +311926,9 @@
           "Jasmine Crockett": 0.5,
           "Juli\u00e1n Castro": 0.5,
           "Nathan Johnson": 0.5,
-          "Roland Gutierrez": 0.5,
           "Ronald Gutierrez": 0.5,
-          "Scott Kelly": 0.5
+          "Scott Kelly": 0.5,
+          "Veronica Escobar": 0.5
         },
         {
           "date": "3/5",
@@ -311762,9 +311939,9 @@
           "Jasmine Crockett": 1.0,
           "Juli\u00e1n Castro": 1.0,
           "Nathan Johnson": 1.0,
-          "Roland Gutierrez": 1.0,
           "Ronald Gutierrez": 1.0,
-          "Scott Kelly": 1.0
+          "Scott Kelly": 1.0,
+          "Veronica Escobar": 1.0
         }
       ],
       "note": null
@@ -311798,11 +311975,6 @@
       },
       "polls": null,
       "time_series": [
-        {
-          "date": "6/3",
-          "polymarket": 46,
-          "kalshi": 44
-        },
         {
           "date": "6/4",
           "polymarket": 45,
@@ -312795,6 +312967,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 100,
+          "kalshi": 89
+        },
+        {
+          "date": "12/20",
           "polymarket": 100,
           "kalshi": 89
         }
@@ -317691,11 +317868,6 @@
       "polls": null,
       "time_series": [
         {
-          "date": "6/3",
-          "polymarket": 4,
-          "kalshi": 5
-        },
-        {
           "date": "6/4",
           "polymarket": 3,
           "kalshi": 5
@@ -318687,6 +318859,11 @@
         },
         {
           "date": "12/19",
+          "polymarket": 0,
+          "kalshi": null
+        },
+        {
+          "date": "12/20",
           "polymarket": 0,
           "kalshi": null
         }
